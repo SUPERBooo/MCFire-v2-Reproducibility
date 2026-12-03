@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "MCFire v3 Public Reproducibility Code"
+message: "If you use this software, please cite it alongside the MCFire v3 dataset on Zenodo."
+type: software
+authors:
+  - given-names: Bo
+    family-names: Ru
+    orcid: "https://orcid.org/0009-0009-8172-1953"
+  - given-names: Shuanggen
+    family-names: Jin
+    orcid: "https://orcid.org/0000-0002-5108-4828"
+version: "3.0.0"
+repository-code: "https://github.com/SUPERBooo/MCFire-v2-Reproducibility"
+license: "MIT"

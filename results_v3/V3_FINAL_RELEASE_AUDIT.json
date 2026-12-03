@@ -1,0 +1,35 @@
+{
+  "2021": {
+    "ready_samples": 1582,
+    "file_count": 1587,
+    "total_mb": 248.56,
+    "leakage": 0,
+    "manifest_sha256": "ca888b2386662856aee0974d6ae58c2ead4ac05b16986568df6063a4a2d4f219"
+  },
+  "2022": {
+    "ready_samples": 1609,
+    "file_count": 1614,
+    "total_mb": 258.12,
+    "leakage": 0,
+    "manifest_sha256": "4c5d074e6742a84f2d4838aeacbf549f1475bf6fd90ba4934b9cdfdf24f2cd1a"
+  },
+  "2024": {
+    "ready_samples": 1835,
+    "file_count": 1840,
+    "total_mb": 288.58,
+    "leakage": 0,
+    "manifest_sha256": "250728ae7150d3fcc65be4b12a8f4f135e3a9e6ff4fe940a7eed6e6ff47ebd99"
+  },
+  "2025": {
+    "ready_samples": 1796,
+    "file_count": 1801,
+    "total_mb": 283.82,
+    "leakage": 0,
+    "manifest_sha256": "bb267cbb4dd504eadb3f3a29fba6c2e193b12a85e06616ea1f3aada65d67e868"
+  },
+  "manuscript_v3_docx": {
+    "path": "E:\\Fire\\\u6807\u7b7e\u5236\u4f5c\\MCFire_Dataset_v2\\MCFire_Dataset_v3_Unified\\manuscript\\MCFire_ScientificData_v3_Polished.docx",
+    "bytes": 7496603,
+    "sha256": "7a865e7e5db96efc64cbdd158089ca3b20d004f8e85ebc16db7e92fc0ac9b1b9"
+  }
+}
