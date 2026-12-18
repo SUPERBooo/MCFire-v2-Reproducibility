@@ -1,0 +1,97 @@
+{
+  "s08_thermal_onset_comparison": {
+    "ALL_READY_FIRES_1824": {
+      "n": 1824,
+      "candidate_onset_pct": 27.36,
+      "persistent_onset_pct": 15.68
+    },
+    "confirmed_scar": {
+      "n_ready": 223,
+      "candidate_onset_n": 6,
+      "candidate_onset_pct": 2.69,
+      "persistent_onset_n": 4,
+      "persistent_onset_pct": 1.79
+    },
+    "subthreshold_scar": {
+      "n_ready": 275,
+      "candidate_onset_n": 6,
+      "candidate_onset_pct": 2.18,
+      "persistent_onset_n": 1,
+      "persistent_onset_pct": 0.36
+    },
+    "no_scar": {
+      "n_ready": 397,
+      "candidate_onset_n": 13,
+      "candidate_onset_pct": 3.27,
+      "persistent_onset_n": 6,
+      "persistent_onset_pct": 1.51
+    },
+    "insufficient_obs": {
+      "n_ready": 31,
+      "candidate_onset_n": 1,
+      "candidate_onset_pct": 3.23,
+      "persistent_onset_n": 1,
+      "persistent_onset_pct": 3.23
+    }
+  },
+  "test_prob_lgb_by_e1_class": {
+    "TEST_ALL_FIRES": {
+      "n": 268,
+      "prob_lgb_median": 0.4293,
+      "prob_lgb_mean": 0.4841,
+      "pred_lgb_pos_rate_pct": 66.42
+    },
+    "TEST_ALL_NEGATIVES": {
+      "n": 1041,
+      "prob_lgb_median": 0.0366,
+      "prob_lgb_mean": 0.1077,
+      "pred_lgb_pos_rate_pct": 19.21
+    },
+    "TEST_AUDITED_confirmed_scar": {
+      "n": 29,
+      "prob_lgb_median": 0.0238,
+      "prob_lgb_mean": 0.0383,
+      "pred_lgb_pos_n": 1,
+      "pred_lgb_pos_rate_pct": 3.45
+    },
+    "TEST_AUDITED_subthreshold_scar": {
+      "n": 49,
+      "prob_lgb_median": 0.0482,
+      "prob_lgb_mean": 0.1338,
+      "pred_lgb_pos_n": 10,
+      "pred_lgb_pos_rate_pct": 20.41
+    },
+    "TEST_AUDITED_no_scar": {
+      "n": 68,
+      "prob_lgb_median": 0.0297,
+      "prob_lgb_mean": 0.0751,
+      "pred_lgb_pos_n": 7,
+      "pred_lgb_pos_rate_pct": 10.29
+    },
+    "TEST_AUDITED_insufficient_obs": {
+      "n": 6,
+      "prob_lgb_median": 0.0354,
+      "prob_lgb_mean": 0.1198,
+      "pred_lgb_pos_n": 2,
+      "pred_lgb_pos_rate_pct": 33.33
+    }
+  },
+  "optical_severity_controls_vs_fires": {
+    "controls_confirmed_scar_n": 242,
+    "controls_confirmed_dNBR_max_median": 0.2826,
+    "controls_confirmed_area_ha_median": 1.2,
+    "controls_confirmed_with_dNBR_ge_0p25_and_area_ge_1ha_n": 92,
+    "controls_confirmed_with_dNBR_ge_0p25_and_area_ge_1ha_pct_of_computable": 9.54,
+    "controls_confirmed_thermal_and_optical_both_n": 6,
+    "controls_confirmed_thermal_and_optical_both_pct_of_ready_computable": 0.67,
+    "strict_fires_n": 1977,
+    "strict_fires_dNBR_max_median": 0.3983,
+    "strict_fires_area_ha_median": 8.3049
+  },
+  "test_confirmed_29_by_landcover": {
+    "CROPLAND": 12,
+    "WOODY_WILDLAND": 8,
+    "OPEN_WILDLAND": 8,
+    "BUILT": 1
+  }
+}

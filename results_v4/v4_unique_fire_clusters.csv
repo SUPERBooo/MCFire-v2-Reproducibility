@@ -1,0 +1,7 @@
+year,ready_fire_events,clusters_1p5km_24h,clusters_5km_72h,ratio_5km_72h_pct,clusters_10km_168h,ratio_10km_168h_pct,max_events_per_5km_72h_cluster,multi_event_5km_72h_clusters
+2021,334,334,330,98.8,322,96.41,2,4
+2022,332,332,328,98.8,323,97.29,3,3
+2023,417,417,412,98.8,405,97.12,2,5
+2024,376,376,374,99.47,368,97.87,2,2
+2025,365,365,359,98.36,354,96.99,3,5
+Total (5-yr global),1824,1824,1802,98.79,1771,97.09,3,20

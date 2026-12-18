@@ -1,0 +1,13 @@
+scenario,neural_model,neural_auc,neural_ci,lgb_auc,lgb_ci,delta_neural_minus_lgb,paired_diff_ci95,paired_diff_excludes_zero,marginal_cis_overlap
+LOYO_test_2021,MaskAwareSTCNN_4D,0.8641,"[0.8369, 0.8887]",0.8576,"[0.8319, 0.8803]",0.0065,"[-0.0204, +0.0320]",False,True
+LOYO_test_2021,MaskAwareSTTransformer_4D,0.8786,"[0.8554, 0.8987]",0.8576,"[0.8319, 0.8803]",0.021,"[-0.0043, +0.0463]",False,True
+LOYO_test_2022,MaskAwareSTCNN_4D,0.8653,"[0.8394, 0.8899]",0.8249,"[0.7982, 0.8506]",0.0404,"[+0.0129, +0.0682]",True,True
+LOYO_test_2022,MaskAwareSTTransformer_4D,0.8542,"[0.8281, 0.8792]",0.8249,"[0.7982, 0.8506]",0.0293,"[-0.0000, +0.0577]",False,True
+LOYO_test_2023,MaskAwareSTCNN_4D,0.8696,"[0.8469, 0.8909]",0.8577,"[0.8354, 0.8783]",0.0119,"[-0.0117, +0.0351]",False,True
+LOYO_test_2023,MaskAwareSTTransformer_4D,0.8632,"[0.8391, 0.8862]",0.8577,"[0.8354, 0.8783]",0.0055,"[-0.0191, +0.0286]",False,True
+LOYO_test_2024,MaskAwareSTCNN_4D,0.8957,"[0.8735, 0.9164]",0.8452,"[0.8199, 0.8703]",0.0505,"[+0.0259, +0.0742]",True,False
+LOYO_test_2024,MaskAwareSTTransformer_4D,0.8847,"[0.8636, 0.9055]",0.8452,"[0.8199, 0.8703]",0.0395,"[+0.0151, +0.0633]",True,True
+LOYO_test_2025,MaskAwareSTCNN_4D,0.8755,"[0.8518, 0.8971]",0.8574,"[0.8341, 0.8798]",0.0181,"[-0.0043, +0.0401]",False,True
+LOYO_test_2025,MaskAwareSTTransformer_4D,0.86,"[0.8352, 0.8830]",0.8574,"[0.8341, 0.8798]",0.0026,"[-0.0192, +0.0237]",False,True
+LOYO_5yr_Pooled,MaskAwareSTCNN_4D,0.8741,"[0.8644, 0.8843]",0.8409,"[0.8307, 0.8519]",0.0332,"[+0.0222, +0.0442]",True,False
+LOYO_5yr_Pooled,MaskAwareSTTransformer_4D,0.8571,"[0.8465, 0.8673]",0.8409,"[0.8307, 0.8519]",0.0162,"[+0.0045, +0.0273]",True,True

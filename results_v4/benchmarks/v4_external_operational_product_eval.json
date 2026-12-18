@@ -1,0 +1,36 @@
+{
+  "product": "NASA FIRMS MODIS Collection 6.1 Active Fire (MOD14/MYD14, Terra + Aqua)",
+  "jaxa_himawari_wlf_status": "Not included: JAXA P-Tree Himawari WLF archive requires registered institutional credentials not configured locally; MODIS C6.1 provides a fully independent non-VIIRS operational baseline.",
+  "nsw_total_modis_detections_2021_2025": 94551,
+  "subgroup_summary": {
+    "5km_causal_3h": {
+      "pooled_TEST_fire_tpr_pct": 4.1,
+      "pooled_TEST_neg_fpr_pct": 0.1,
+      "by_landcover_fire_tpr_pct": {
+        "BUILT": 0.0,
+        "CROPLAND": 6.93,
+        "OPEN_WILDLAND": 4.23,
+        "WOODY_WILDLAND": 1.47
+      },
+      "by_diurnal_fire_tpr_pct": {
+        "DAY": 4.74,
+        "NIGHT": 2.78
+      }
+    },
+    "5km_sym_pm3h": {
+      "pooled_TEST_fire_tpr_pct": 17.91,
+      "pooled_TEST_neg_fpr_pct": 0.1,
+      "by_landcover_fire_tpr_pct": {
+        "BUILT": 0.0,
+        "CROPLAND": 26.86,
+        "OPEN_WILDLAND": 13.72,
+        "WOODY_WILDLAND": 15.62
+      },
+      "by_diurnal_fire_tpr_pct": {
+        "DAY": 23.12,
+        "NIGHT": 3.71
+      }
+    }
+  },
+  "elapsed_sec": 1.66
+}

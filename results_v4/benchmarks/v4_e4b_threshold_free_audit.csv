@@ -1,0 +1,5 @@
+model,n_compact_fire,n_recurrent_source,auc_compact_fire_vs_recurrent,auc_compact_fire_vs_recurrent_lo,auc_compact_fire_vs_recurrent_hi,auc_large_complex_vs_recurrent,auc_large_complex_vs_recurrent_lo,auc_large_complex_vs_recurrent_hi,thr_at_70pct_fire_tpr,achieved_fire_tpr_pct,bg_neg_fpr_at_70pct_fire_tpr,recurrent_fpr_at_70pct_fire_tpr,recurrent_fpr_at_70pct_ci95,large_complex_tpr_at_70pct_fire_tpr,native_loyo_fire_tpr_pct,native_loyo_bg_fpr_pct,native_loyo_recurrent_fpr_pct,native_loyo_large_complex_tpr_pct
+LR_FUSION74,1824,434,0.6318,0.6043,0.6583,0.7294,0.6943,0.7636,0.4662,70.01,23.57,54.38,"[49.67, 59.01]",80.18,66.94,20.14,50.0,78.36
+LightGBM_FUSION74,1824,434,0.6168,0.5876,0.6446,0.6939,0.6596,0.7277,0.266,70.01,19.13,58.29,"[53.60, 62.84]",79.04,70.39,18.72,60.37,79.73
+MaskAwareSTCNN_4D,1824,434,0.6033,0.5744,0.632,0.6549,0.6183,0.6924,0.5912,70.07,10.3,56.91,"[52.21, 61.49]",74.94,76.37,17.52,64.06,80.41
+MaskAwareSTTransformer_4D,1824,434,0.6238,0.5967,0.6515,0.6682,0.6306,0.7017,0.4017,70.01,13.29,55.53,"[50.83, 60.14]",77.68,69.3,11.68,53.46,75.85

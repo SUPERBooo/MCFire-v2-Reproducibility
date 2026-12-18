@@ -1,0 +1,54 @@
+{
+  "memo_1_viirs_exclusion_window": "Negative control VIIRS exclusion window is strictly (10 km & +/-24 h) OR (5 km & +/-168 h) [NEVER write '5 km / +/-48 h'].",
+  "memo_2_e1_terminology_and_dnbr_scope": {
+    "terminology": "In manuscript text and Supplementary Table S5, refer to the 242 optical-only control triggers as 'optical-rule trigger (no VIIRS anchor)' rather than 'confirmed_scar'; always pair with the 0.67% (6/895; persistent 0.45%, 4/895) joint optical+thermal upper bound and the connected-area contrast (1.20 ha controls vs 8.30 ha strict fires).",
+    "strict_confirmed_1977_n": 1977,
+    "ready_fires_1824_n": 1824,
+    "core500_dNBR_max_median_1977": 0.3983,
+    "core500_dNBR_max_median_1824": 0.3963,
+    "viirs_prior_dNBR_max_median_1977": 0.4265,
+    "viirs_prior_dNBR_max_median_1824": 0.4235,
+    "connected_area_ha_median_1977": 8.3049,
+    "connected_area_ha_median_1824": 8.6453
+  },
+  "memo_3_e1_local_vs_regional_interpretation": "When explaining why Local controls (28.22%) show a higher optical-rule trigger rate than Regional controls (21.89%), objectively note that local matched controls share the same high-agricultural-activity and synchronous seasonal-phenology neighborhood as fire events, while exhibiting no elevation in Himawari thermal onset rate relative to no_scar controls (2.69% vs 3.27%).",
+  "memo_4_canonical_loyo_0min_precision": {
+    "rule": "All 5-year equal-weighted LOYO means across Task 2 (v4_transfer_loyo_and_era.csv), Task 3 lead-time 0 min row (v4_e4a_leadtime_curve.csv), and Task 3 learning curve k=4 row (v4_e4a_learning_curve.csv) are computed from the exact same v4_loyo_pooled_predictions.csv by averaging unrounded yearly floats and rounding ONCE to 4 decimal places, eliminating the 0.0001 double-rounding discrepancy.",
+    "canonical_loyo_5yr_eqmean": {
+      "LR_FUSION74": {
+        "roc_auc": 0.7991,
+        "roc_auc_exact_6dp": 0.799123,
+        "ap": 0.6345
+      },
+      "LightGBM_FUSION74": {
+        "roc_auc": 0.8485,
+        "roc_auc_exact_6dp": 0.848536,
+        "ap": 0.7212
+      },
+      "MaskAwareSTCNN_4D": {
+        "roc_auc": 0.8741,
+        "roc_auc_exact_6dp": 0.874051,
+        "ap": 0.7642
+      },
+      "MaskAwareSTTransformer_4D": {
+        "roc_auc": 0.8681,
+        "roc_auc_exact_6dp": 0.868129,
+        "ap": 0.7518
+      }
+    }
+  },
+  "memo_5_v4_model_params_and_seed_ci_ratios": {
+    "MaskAwareSTCNN_4D_trainable_params": 78194,
+    "MaskAwareSTTransformer_4D_trainable_params": 121458,
+    "replaces_legacy_v3_param_text": "Replace old '6.2 x 10^4' with exact '78,194' (MaskAwareSTCNN) and '121,458' (MaskAwareSTTransformer).",
+    "seed_sd_vs_test_ci_halfwidth_ratios": {
+      "neural_4d_models_range": "~2.5-3.4x (MaskAwareSTCNN: 3.4x single-year / 2.5x pooled; MaskAwareSTTransformer: 2.7x single-year / 3.2x pooled)",
+      "tabular_models_range": "~7-13x (LR_FUSION74: 10.9x single-year / 7.2x pooled; LightGBM_FUSION74: 12.2x single-year / 12.9x pooled)"
+    }
+  },
+  "memo_6_modis_c61_overpass_physics_and_neg_endorsement": {
+    "causal_3h_interpretation": "5 km & causal 3 h [t0-3h, t0] TPR = 4.28% (78/1,824; TEST 4.10%) specifically measures pre-VIIRS polar-orbiting first-detection rate, which is physically constrained by the tight overpass-time proximity between Aqua MODIS (~13:30/01:30 LST) and SNPP/NOAA-20 VIIRS (~13:20-13:30 LST), plus Terra MODIS (~10:30/22:30 LST) preceding afternoon ignitions.",
+    "contemporaneous_sensitivity_interpretation": "5 km & symmetric +/-3 h TPR = 18.53% (338/1,824; daytime 23.12%, nighttime 3.71%) and 5 km & +/-24 h TPR = 25.00% (456/1,824) quantify true operational 1-km MODIS sensitivity to MCFire's compact small-to-moderate fire population on contemporaneous and daily scales (showing 75%-81% of MCFire fires fall below MODIS 1-km operational detection limits).",
+    "negative_pool_cleanliness_endorsement": "MODIS C6.1 FPR across all 7,021 ready negative controls is only 0.03% (2/7,021) at causal 3 h, 0.04% (3/7,021) at +/-3 h, and 0.10% (7/7,021) at +/-24 h (Local 0.06%-0.09%, Regional 0.00%-0.11%), providing fully independent non-VIIRS endorsement of negative-control pool cleanliness."
+  }
+}

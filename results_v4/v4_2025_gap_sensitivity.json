@@ -1,0 +1,24 @@
+{
+  "credential_and_source_audit": {
+    "ptree_user_env_set": false,
+    "ptree_password_env_set": false,
+    "jma_himawaricloud_env_set": false,
+    "home_netrc_exists": false,
+    "home_ptree_exists": false,
+    "noaa_aws_2025_10_15_0300_count": 0,
+    "noaa_aws_2025_11_15_0300_count": 0,
+    "backfill_feasible_locally": false,
+    "action_taken": "Retained 8,845 verified ready sequences; added coverage_flag column to v4 annual split CSVs and generated v4_2025_gap_sensitivity.csv"
+  },
+  "gap_period_summary": {
+    "s05_2025_total": 2091,
+    "s07_2025_total": 1796,
+    "s05_2025_oct_nov": 348,
+    "s07_2025_oct_nov": 112,
+    "s05_2025_oct_nov_excluded": 236,
+    "s07_2025_oct_nov_retention_pct": 32.18,
+    "s07_2025_oct_retention_pct": 50.67,
+    "s07_2025_nov_retention_pct": 18.18
+  },
+  "elapsed_seconds": 86.13
+}

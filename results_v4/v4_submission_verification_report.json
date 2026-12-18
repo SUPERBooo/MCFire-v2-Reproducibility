@@ -1,0 +1,204 @@
+{
+  "lock_file": "E:\\Fire\\\u6807\u7b7e\u5236\u4f5c\\MCFire_Dataset_v2\\MCFire_Dataset_v4_Unified\\manuscript\\CANONICAL_MANUSCRIPT_LOCK.json",
+  "documents": {
+    "InlineFigures": {
+      "file": "MCFire_ScientificData_v4_Final_InlineFigures.docx",
+      "size_bytes": 17593584,
+      "size_mb": 17.59,
+      "sha256": "3fcb1dbd41fd164a34d5cdb20975333547a6a5b578f9b9d88a54ee10d75201cf",
+      "tables": 8,
+      "paragraphs": 155,
+      "title_chars": 102,
+      "abstract_words": 162,
+      "table6_data_rows": 7,
+      "figure_caption_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "omath_total": 12,
+      "omath_sections": [
+        "Methods"
+      ],
+      "embedded_figures": 9,
+      "references_count": 42,
+      "first_seen_cites_count": 42,
+      "limitations_words": 161,
+      "errors": [],
+      "warnings": [],
+      "pass": true
+    },
+    "EndFigures": {
+      "file": "MCFire_ScientificData_v4_Final_EndFigures.docx",
+      "size_bytes": 17592959,
+      "size_mb": 17.59,
+      "sha256": "12ce51bcc1a058a114304c27d95958ce08e235b5f7b31fd784b1d92c590e39a7",
+      "tables": 8,
+      "paragraphs": 156,
+      "title_chars": 102,
+      "abstract_words": 162,
+      "table6_data_rows": 7,
+      "figure_caption_order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "omath_total": 12,
+      "omath_sections": [
+        "Methods"
+      ],
+      "embedded_figures": 9,
+      "references_count": 42,
+      "first_seen_cites_count": 42,
+      "limitations_words": 161,
+      "errors": [],
+      "warnings": [],
+      "pass": true
+    },
+    "SupplementaryInformation": {
+      "file": "MCFire_ScientificData_v4_Final_Supplementary_Information.docx",
+      "size_bytes": 61718,
+      "size_mb": 0.06,
+      "sha256": "1b84a5a1b90f2b8ed2be36b7ed618e2d2963ba8f24f496526437c2652e8a39f2",
+      "tables": 13,
+      "paragraphs": 28,
+      "errors": [],
+      "warnings": [],
+      "pass": true
+    }
+  },
+  "figures": {
+    "pass": true,
+    "figures": {
+      "Figure1_Data_Construction_PRISMA_v4": {
+        "png": true,
+        "pdf": true,
+        "svg": true,
+        "size_px": [
+          4584,
+          5294
+        ],
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "Figure2_VIIRS_Event_Construction_v4": {
+        "png": true,
+        "pdf": true,
+        "svg": true,
+        "size_px": [
+          4320,
+          5280
+        ],
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "Figure3_Sentinel2_V23_019644_v4": {
+        "png": true,
+        "pdf": true,
+        "svg": true,
+        "size_px": [
+          7030,
+          2754
+        ],
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "Figure4_Thermal_Showcase_V23_019644_v4": {
+        "png": true,
+        "pdf": true,
+        "svg": true,
+        "size_px": [
+          6275,
+          6662
+        ],
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "Figure5_Annual_Spatial_Distribution_v4": {
+        "png": true,
+        "pdf": true,
+        "svg": true,
+        "size_px": [
+          6154,
+          7211
+        ],
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "Figure6_Observation_Availability_v4": {
+        "png": true,
+        "pdf": true,
+        "svg": true,
+        "size_px": [
+          5352,
+          4036
+        ],
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "Figure7_MultiParadigm_Benchmarks_v4": {
+        "png": true,
+        "pdf": true,
+        "svg": true,
+        "size_px": [
+          7196,
+          2809
+        ],
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "Figure8_Dataset_Diagnostics_v4": {
+        "png": true,
+        "pdf": true,
+        "svg": true,
+        "size_px": [
+          6268,
+          6163
+        ],
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      },
+      "Figure9_LeadTime_and_Learning_Curves_v4": {
+        "png": true,
+        "pdf": true,
+        "svg": true,
+        "size_px": [
+          6316,
+          2942
+        ],
+        "dpi": [
+          599.9988,
+          599.9988
+        ]
+      }
+    }
+  }
+}

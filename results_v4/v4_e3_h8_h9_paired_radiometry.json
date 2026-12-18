@@ -1,0 +1,61 @@
+{
+  "aws_h9_first_available_date_utc": "2022/11/05",
+  "parallel_window_note": "Official JMA H8/H9 parallel distribution ran 2022-09-27 to 2022-12-13 05:00 UTC; NOAA AWS public bucket noaa-himawari9 begins archival on 2022/11/05, providing 38 days of exact-timestamp H8/H9 overlap.",
+  "paired_scans_evaluated": 24,
+  "nsw_land_pixels_per_scan": 147477,
+  "total_downloaded_mb": 673.62,
+  "overall_by_band_H9_minus_H8": {
+    "B07": {
+      "n_pairs": 3539422,
+      "mean_bias_k": 1.1371,
+      "sd_k": 1.377,
+      "rmsd_k": 1.7858,
+      "median_bias_k": 0.6532,
+      "p05_k": -0.1879,
+      "p25_k": 0.3109,
+      "p75_k": 1.6427,
+      "p95_k": 4.0003
+    },
+    "B14": {
+      "n_pairs": 3539448,
+      "mean_bias_k": -0.0343,
+      "sd_k": 0.8123,
+      "rmsd_k": 0.813,
+      "median_bias_k": -0.0727,
+      "p05_k": -1.0995,
+      "p25_k": -0.218,
+      "p75_k": 0.1287,
+      "p95_k": 1.1352
+    },
+    "B15": {
+      "n_pairs": 3539448,
+      "mean_bias_k": 0.0396,
+      "sd_k": 0.7376,
+      "rmsd_k": 0.7387,
+      "median_bias_k": 0.045,
+      "p05_k": -0.9459,
+      "p25_k": -0.1287,
+      "p75_k": 0.2041,
+      "p95_k": 1.0351
+    }
+  },
+  "elapsed_seconds": 183.67,
+  "hsd_header_block5_central_wavelength_um": {
+    "B07": {
+      "H08": 3.8853,
+      "H09": 3.8289,
+      "delta_H9_minus_H8_um": -0.0564
+    },
+    "B14": {
+      "H08": 11.2395,
+      "H09": 11.208,
+      "delta_H9_minus_H8_um": -0.0315
+    },
+    "B15": {
+      "H08": 12.3806,
+      "H09": 12.3648,
+      "delta_H9_minus_H8_um": -0.0158
+    }
+  },
+  "physical_interpretation_b07_shift": "Himawari-9 B07 central wavelength (3.8289 um) is blue-shifted by -0.0564 um relative to Himawari-8 (3.8853 um), increasing reflected solar radiance in daytime scenes (DAY mean bias +1.6637 K vs NIGHT +0.3387 K; peaking at +2.3207 K in 240-270 K reflective clouds). Thermal-infrared B14 (-0.0343 K) and B15 (+0.0396 K) show sub-0.05 K mean agreement across day and night."
+}

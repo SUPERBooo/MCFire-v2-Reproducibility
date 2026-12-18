@@ -1,0 +1,127 @@
+{
+  "v4_spatial_crop_audit": {
+    "total_ready_npz_checked": 8845,
+    "original_patch_shape": [
+      81,
+      81
+    ],
+    "cropped_patch_shape": [
+      41,
+      41
+    ],
+    "half_width_px": 20,
+    "max_abs_row_off_across_all_8845": 14,
+    "max_abs_col_off_across_all_8845": 17,
+    "valid_pixels_lost": 0,
+    "mean_valid_pixel_density_v3_81x81_pct": 10.24,
+    "mean_valid_pixel_density_v4_41x41_pct": 39.97
+  },
+  "storage_summary_5yr": {
+    "compression_algorithm": "numpy.savez_compressed (ZIP_DEFLATED, zlib default level 6)",
+    "total_npz_files": 8845,
+    "total_csv_json_files_in_annual_releases": 29,
+    "s2_optical_master_file_mb": 2.85,
+    "v3_npz_mean_mb": 0.1567,
+    "v3_npz_median_mb": 0.1588,
+    "v4_npz_mean_mb": 0.0961,
+    "v4_npz_median_mb": 0.0958,
+    "v3_npz_compressed_total_gb": 1.3863,
+    "v4_npz_compressed_total_gb": 0.8503,
+    "compressed_size_reduction_pct": 38.67,
+    "v3_npz_uncompressed_total_gb": 26.4712,
+    "v4_npz_uncompressed_total_gb": 6.7905,
+    "uncompressed_size_reduction_pct": 74.35,
+    "v4_all_releases_total_gb": 0.8638
+  },
+  "per_year_storage": {
+    "2021": {
+      "npz_count": 1582,
+      "csv_json_count": 6,
+      "total_files": 1588,
+      "v3_npz_compressed_gb": 0.2466,
+      "v4_npz_compressed_gb": 0.151,
+      "v3_npz_uncompressed_gb": 4.7346,
+      "v4_npz_uncompressed_gb": 1.2145,
+      "v4_npz_mean_mb": 0.0955,
+      "v4_npz_median_mb": 0.0944,
+      "v4_release_total_gb": 0.1534,
+      "max_vza_diff_vs_s09_deg": 38.2984,
+      "manifest_sha256": "1fd6c42fb7c0968d84aa387ca88d65d3e96cfe48a98f89a0b9e3c6b44e23442a",
+      "elapsed_s": 29.54
+    },
+    "2022": {
+      "npz_count": 1609,
+      "csv_json_count": 6,
+      "total_files": 1615,
+      "v3_npz_compressed_gb": 0.2562,
+      "v4_npz_compressed_gb": 0.1583,
+      "v3_npz_uncompressed_gb": 4.8154,
+      "v4_npz_uncompressed_gb": 1.2353,
+      "v4_npz_mean_mb": 0.0984,
+      "v4_npz_median_mb": 0.099,
+      "v4_release_total_gb": 0.1607,
+      "max_vza_diff_vs_s09_deg": 38.2516,
+      "manifest_sha256": "09d16fe420c0f1527db9189291ddd9113e3299b4d408e7180c5a773172311674",
+      "elapsed_s": 33.29
+    },
+    "2023": {
+      "npz_count": 2023,
+      "csv_json_count": 5,
+      "total_files": 2028,
+      "v3_npz_compressed_gb": 0.3156,
+      "v4_npz_compressed_gb": 0.1935,
+      "v3_npz_uncompressed_gb": 6.0545,
+      "v4_npz_uncompressed_gb": 1.5531,
+      "v4_npz_mean_mb": 0.0956,
+      "v4_npz_median_mb": 0.0952,
+      "v4_release_total_gb": 0.1968,
+      "max_vza_diff_vs_s09_deg": null,
+      "manifest_sha256": "3ca2161bb220c194e007b89bba5b51c6004bb8d317f8ad8f3482263b0e9d8eb8",
+      "elapsed_s": 37.16
+    },
+    "2024": {
+      "npz_count": 1835,
+      "csv_json_count": 6,
+      "total_files": 1841,
+      "v3_npz_compressed_gb": 0.2864,
+      "v4_npz_compressed_gb": 0.1754,
+      "v3_npz_uncompressed_gb": 5.4917,
+      "v4_npz_uncompressed_gb": 1.4088,
+      "v4_npz_mean_mb": 0.0956,
+      "v4_npz_median_mb": 0.0951,
+      "v4_release_total_gb": 0.1781,
+      "max_vza_diff_vs_s09_deg": 38.2757,
+      "manifest_sha256": "6bca3da411f6eddb3e096205bc78f8f2efebfcaf9a5579277cfec5886a66624e",
+      "elapsed_s": 33.14
+    },
+    "2025": {
+      "npz_count": 1796,
+      "csv_json_count": 6,
+      "total_files": 1802,
+      "v3_npz_compressed_gb": 0.2816,
+      "v4_npz_compressed_gb": 0.172,
+      "v3_npz_uncompressed_gb": 5.375,
+      "v4_npz_uncompressed_gb": 1.3788,
+      "v4_npz_mean_mb": 0.0958,
+      "v4_npz_median_mb": 0.0955,
+      "v4_release_total_gb": 0.1748,
+      "max_vza_diff_vs_s09_deg": 38.3885,
+      "manifest_sha256": "da377c4aa4950f15b98b569285b3781de909632ba9fc755131f215cf3f1ac389",
+      "elapsed_s": 30.66
+    }
+  },
+  "compute_and_hardware": {
+    "os": "Windows 11 (AMD64)",
+    "cpu_count_logical": 16,
+    "gpu": "NVIDIA GeForce RTX 5060 Ti (8.5 GB VRAM)",
+    "python_version": "3.13.15",
+    "numpy_version": "2.5.2",
+    "pandas_version": "3.0.5",
+    "measured_stage_timings_seconds": {
+      "task2_unique_fire_clusters": 0.23,
+      "task2_s2_optical_3000_master": 0.47,
+      "task2_v4_8845_npz_crop_geom_and_manifests": 163.79,
+      "task2_total": 167.2
+    }
+  }
+}

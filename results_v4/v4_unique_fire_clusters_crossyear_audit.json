@@ -1,0 +1,99 @@
+{
+  "total_ready_fires": 1824,
+  "thresholds": {
+    "5km_72h": {
+      "column": "unique_fire_cluster_id_5km_72h",
+      "annual_unique_counts": {
+        "2021": 330,
+        "2022": 328,
+        "2023": 412,
+        "2024": 374,
+        "2025": 359
+      },
+      "sum_of_annual_counts": 1803,
+      "global_5yr_unique_count": 1802,
+      "difference_sum_minus_global": 1,
+      "cross_year_cluster_count": 1,
+      "cross_year_clusters": [
+        {
+          "cluster_id": "FC05_0656",
+          "years_spanned": [
+            2022,
+            2023
+          ],
+          "n_events": 2,
+          "pairwise_distance_km": [
+            0.237
+          ],
+          "time_span_hours": 71.867,
+          "events": [
+            {
+              "sample_id": "V22_013866",
+              "release_year": 2022,
+              "reference_time_utc": "2022-12-31T04:28:00+00:00",
+              "lat": -34.647799,
+              "lon": 146.049919,
+              "split": "TRAIN"
+            },
+            {
+              "sample_id": "V23_000034",
+              "release_year": 2023,
+              "reference_time_utc": "2023-01-03T04:20:00+00:00",
+              "lat": -34.649927,
+              "lon": 146.050069,
+              "split": "TRAIN"
+            }
+          ]
+        }
+      ],
+      "explained_exactly_by_cross_year_boundary": true
+    },
+    "10km_168h": {
+      "column": "unique_fire_cluster_id_10km_168h",
+      "annual_unique_counts": {
+        "2021": 322,
+        "2022": 323,
+        "2023": 405,
+        "2024": 368,
+        "2025": 354
+      },
+      "sum_of_annual_counts": 1772,
+      "global_5yr_unique_count": 1771,
+      "difference_sum_minus_global": 1,
+      "cross_year_cluster_count": 1,
+      "cross_year_clusters": [
+        {
+          "cluster_id": "FC10_0643",
+          "years_spanned": [
+            2022,
+            2023
+          ],
+          "n_events": 2,
+          "pairwise_distance_km": [
+            0.237
+          ],
+          "time_span_hours": 71.867,
+          "events": [
+            {
+              "sample_id": "V22_013866",
+              "release_year": 2022,
+              "reference_time_utc": "2022-12-31T04:28:00+00:00",
+              "lat": -34.647799,
+              "lon": 146.049919,
+              "split": "TRAIN"
+            },
+            {
+              "sample_id": "V23_000034",
+              "release_year": 2023,
+              "reference_time_utc": "2023-01-03T04:20:00+00:00",
+              "lat": -34.649927,
+              "lon": 146.050069,
+              "split": "TRAIN"
+            }
+          ]
+        }
+      ],
+      "explained_exactly_by_cross_year_boundary": true
+    }
+  }
+}

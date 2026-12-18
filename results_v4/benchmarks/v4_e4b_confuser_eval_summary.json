@@ -1,0 +1,65 @@
+{
+  "sampled_manifest_n": 1000,
+  "ready_npz_n": 873,
+  "retention_pct": 87.3,
+  "ready_counts_by_label": {
+    "LARGE_COMPLEX": 439,
+    "RECURRENT_SOURCE": 434
+  },
+  "ready_counts_by_year_and_label": {
+    "2021": {
+      "LARGE_COMPLEX": 90,
+      "RECURRENT_SOURCE": 87
+    },
+    "2022": {
+      "LARGE_COMPLEX": 90,
+      "RECURRENT_SOURCE": 89
+    },
+    "2023": {
+      "LARGE_COMPLEX": 87,
+      "RECURRENT_SOURCE": 93
+    },
+    "2024": {
+      "LARGE_COMPLEX": 90,
+      "RECURRENT_SOURCE": 87
+    },
+    "2025": {
+      "LARGE_COMPLEX": 82,
+      "RECURRENT_SOURCE": 78
+    }
+  },
+  "total_npz_size_mb": 80.31,
+  "schema_audit": {
+    "bad_shape_count": 0,
+    "missing_or_bad_geom_count": 0,
+    "bad_hard_pool_flag_count": 0,
+    "overlap_with_main_8845_count": 0,
+    "pass": true
+  },
+  "comparison_with_main_loyo": {
+    "LR_FUSION74": {
+      "main_loyo_compact_fire_tpr_pct": 66.94,
+      "aux_large_complex_tpr_pct": 78.36,
+      "main_loyo_bg_neg_fpr_pct": 20.14,
+      "aux_recurrent_source_fpr_pct": 50.0
+    },
+    "LightGBM_FUSION74": {
+      "main_loyo_compact_fire_tpr_pct": 70.39,
+      "aux_large_complex_tpr_pct": 79.73,
+      "main_loyo_bg_neg_fpr_pct": 18.72,
+      "aux_recurrent_source_fpr_pct": 60.37
+    },
+    "MaskAwareSTCNN_4D": {
+      "main_loyo_compact_fire_tpr_pct": 76.37,
+      "aux_large_complex_tpr_pct": 80.41,
+      "main_loyo_bg_neg_fpr_pct": 17.52,
+      "aux_recurrent_source_fpr_pct": 64.06
+    },
+    "MaskAwareSTTransformer_4D": {
+      "main_loyo_compact_fire_tpr_pct": 69.3,
+      "aux_large_complex_tpr_pct": 75.85,
+      "main_loyo_bg_neg_fpr_pct": 11.68,
+      "aux_recurrent_source_fpr_pct": 53.46
+    }
+  }
+}

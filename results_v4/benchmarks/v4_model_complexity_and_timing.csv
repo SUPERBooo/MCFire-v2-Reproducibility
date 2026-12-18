@@ -1,0 +1,5 @@
+model,input_dims,trainable_params,mean_annual_train_sec,mean_loyo_fold_train_sec,peak_gpu_vram_gb,device
+LR_FUSION74,74 tabular features (+ missing indicators),75,1.99,14.56,0.0,CPU (liblinear)
+LightGBM_FUSION74,74 tabular features,200-300 trees x 15-31 leaves,9.95,16.91,0.0,CPU (multi-thread)
+MaskAwareSTCNN_4D,19 x 9 x 41 x 41 native tensor + 19-slot mask,78194,42.76,131.1,0.962,NVIDIA GeForce RTX 5060 Ti (AMP fp16)
+MaskAwareSTTransformer_4D,19 x 9 x 41 x 41 native tensor + 19-slot mask,121458,30.36,159.71,0.963,NVIDIA GeForce RTX 5060 Ti (AMP fp16)
